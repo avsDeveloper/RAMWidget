@@ -1,0 +1,11 @@
+{
+    "uuid": "ram-cleaner@ramwidget",
+    "name": "RAM Cleaner",
+    "description": "Clear RAM cache with a single click from the panel",
+    "version": "1.0",
+    "applet-type": "normal",
+    "icon": "edit-clear",
+    "author": "RAMWidget",
+    "website": "",
+    "max-instances": 1
+}

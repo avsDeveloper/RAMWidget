@@ -1,0 +1,11 @@
+{
+    "uuid": "ram-cleaner@local",
+    "name": "RAM Cleaner",
+    "description": "Clear RAM cache with a single click",
+    "version": "1.0",
+    "applet-type": "normal",
+    "icon": "applications-system",
+    "author": "Local User",
+    "website": "",
+    "max-instances": 1
+}

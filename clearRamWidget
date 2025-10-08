@@ -1,0 +1,26 @@
+#!/bin/bash
+
+# RAM Cleaner Widget Script
+# This script clears the RAM cache using the drop_caches command
+
+# Function to clear RAM
+clear_ram() {
+    echo "Clearing RAM cache..."
+    echo 1 | sudo tee /proc/sys/vm/drop_caches > /dev/null
+    if [ $? -eq 0 ]; then
+        echo "RAM cache cleared successfully!"
+        notify-send "RAM Cleaner" "RAM cache cleared successfully!" -i dialog-information
+    else
+        echo "Failed to clear RAM cache. Make sure you have sudo privileges."
+        notify-send "RAM Cleaner" "Failed to clear RAM cache. Check permissions." -i dialog-error
+    fi
+}
+
+# Check if running with GUI notification support
+if command -v notify-send &> /dev/null; then
+    clear_ram
+else
+    echo "notify-send not found. Installing libnotify-bin..."
+    sudo apt-get update && sudo apt-get install -y libnotify-bin
+    clear_ram
+fi

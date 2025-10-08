@@ -1,0 +1,33 @@
+{
+    "layout": {
+        "type": "layout",
+        "pages": ["general"],
+        "general": {
+            "type": "page",
+            "title": "General",
+            "sections": ["appearance", "behavior"]
+        },
+        "appearance": {
+            "type": "section",
+            "title": "Appearance",
+            "keys": ["icon-name"]
+        },
+        "behavior": {
+            "type": "section", 
+            "title": "Behavior",
+            "keys": ["show-notifications"]
+        }
+    },
+    "icon-name": {
+        "type": "iconfilechooser",
+        "default": "edit-clear",
+        "description": "Icon",
+        "tooltip": "Choose an icon for the applet. Good options: edit-clear, user-trash-symbolic, gtk-clear, process-stop"
+    },
+    "show-notifications": {
+        "type": "checkbox",
+        "default": true,
+        "description": "Show notifications",
+        "tooltip": "Show desktop notifications when clearing RAM"
+    }
+}
